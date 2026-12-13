@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G11_odd_write_universal: universal form of the odd-n write position R = 3m + 1 (needs induction; Robinson's Q has none)
+(rlt-goal
+  (id LEMMA001.G11_odd_write_universal)
+  (convention NAT-LOGIC)
+  (goal "∀m. (2 × m + 1) + m = 3 × m + 1")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

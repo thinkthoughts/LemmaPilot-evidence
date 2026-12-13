@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G05_member_12: 12 = 3^1 (3·1 + 1): 12 is in A026225 (i = 1, 3^1 written 3)
+(rlt-goal
+  (id LEMMA001.G05_member_12)
+  (convention NAT-LOGIC)
+  (goal "∃k. 12 = 3 × (3 × k + 1)")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

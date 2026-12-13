@@ -1,0 +1,18 @@
+# id	action	expected	note
+G01_fill_n7	prove+check	ACCEPT	prover certificate, kernel replay
+G02_fill_n8	prove+check	ACCEPT	prover certificate, kernel replay
+G03_fill_n4	prove+check	ACCEPT	prover certificate, kernel replay
+G04_member_4	prove+check	ACCEPT	prover certificate, kernel replay
+G05_member_12	prove+check	ACCEPT	prover certificate, kernel replay
+G06_member_9	prove+check	ACCEPT	prover certificate, kernel replay
+G09_bound_13	prove+check	ACCEPT	prover certificate, kernel replay
+G10_record_fail_4	prove+check	ACCEPT	prover certificate, kernel replay
+G07_not_form_5	generate+check	ACCEPT	gen_nonmember.py, kernel replay
+G08_not_dvd3_5	generate+check	ACCEPT	gen_nonmember.py, kernel replay
+G11_odd_write_universal	prove	NOT_FOUND	needs induction; Robinson's Q has none (limitation, not a disproof)
+N01_false_member_5	prove	NOT_FOUND	negative control: false statement
+N02_false_fill_n7	prove	NOT_FOUND	negative control: false statement
+T01_goal_altered	check	REFUSED	G01 certificate with goal 7 + h = 11
+T02_axioms_peano_add	check	REFUSED	G09 certificate declaring PEANO-ADD (no multiplication axioms)
+T03_step_deleted	check	REFUSED	G07 certificate with the Q1 instance step removed
+T04_conclusion_altered	check	REFUSED	G08 certificate concluding ¬(3 ∣ 6)

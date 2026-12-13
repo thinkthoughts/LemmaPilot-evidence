@@ -1,0 +1,81 @@
+{
+  "id": "RLT-LEMMA-001A",
+  "registered_on": "2026-12-13",
+  "repositories": {
+    "ilakkmanoharan/LemmaPilot-evidence": {
+      "role": "upstream evidence source (registered upstream for branch rlt-lemma-001)",
+      "commit": "a4b6be7d065ab797dac7c3460eab0f260081fbc7"
+    },
+    "thinkthoughts/LemmaPilot-evidence": {
+      "role": "fork carrying this assessment; main identical to upstream at registration",
+      "commit": "a4b6be7d065ab797dac7c3460eab0f260081fbc7",
+      "branch": "rlt-lemma-001"
+    },
+    "thinkthoughts/rlt": {
+      "role": "independent RLT kernel, used unchanged",
+      "commit": "6514e29a59e2805b7feded176763318afe05b1d5",
+      "kernel_rs_files_sha256_of_sorted_sha256sum": "4e502bd246592867d3c75905eda47b93f768d20373a23229a06dc2f8eff4389e",
+      "Cargo.lock": "d24d9822b21d690fb790c47022903650ce6287beff95ab0be49c0ff274dbf407"
+    },
+    "lefttosolve2/open-math-agents": {
+      "role": "upstream statement, original proof, checker",
+      "commits": {
+        "9f415ee8d4650ffe3ac89b3e3015ea252f3ea0e5": "cited in LemmaPilot README as the proof source",
+        "c7adc2f84afaee53cfb199098cc39a031c29505a": "upstream main measured by LemmaPilot; base of submission commit; tools/check.sh and tools/prooflen.py used here",
+        "1863af755d33304d1aa4b672b8231253032e7b77": "1-13rm0d, 2026-12-07: shorter oeis-a026225 proof",
+        "92b21883e12921603e3b95c9273d44fc474c9316": "merge of PR #222642 into main, 2026-12-07 22:14:52 UTC",
+        "92899a75162ce1db450d1b43fbf884174655018d": "upstream main observed 2026-12-13 16:35:41 UTC (proof identical to PR #222642)"
+      },
+      "files": {
+        "statements/oeis-a026225.lean@c7adc2f8 (= @9f415ee8 = @92899a75)": "546c8e83fe6aa16cb55125c18382eb88af24b97642b0af6905981dcaf21c8e44",
+        "proofs/oeis-a026225.lean@c7adc2f8 (= @9f415ee8)": "6b80ea49f00b1060a15cff6bdffd3deef2077827217e26311b2480301009cc6d",
+        "proofs/oeis-a026225.lean@92899a75 (= PR #222642)": "0bd1a47d2bd971ec61cb9fec5c57516bce41be9c3e62ad6d4c1c5cd0c0753de6",
+        "tools/prooflen.py@c7adc2f8": "598722cd5a08e507ebcb471cf269f4a3af5cc799d2b794d668787c2cabc811b1"
+      }
+    },
+    "ilakkmanoharan/open-math-agents": {
+      "role": "LemmaPilot submission fork",
+      "branch": "oma/oeis-a026225",
+      "commit": "c628c7a3b8a78f822a005716a8086ba3deeaaed8",
+      "parent": "c7adc2f84afaee53cfb199098cc39a031c29505a",
+      "proofs/oeis-a026225.lean": "9e2304356700c2aefd6c01097ce73ec82b0051d32d93da63d14aabf134bf2561",
+      "branch_head_observed_2026-12-13": "c628c7a3b8a78f822a005716a8086ba3deeaaed8"
+    },
+    "google-deepmind/formal-conjectures": {
+      "role": "pinned checker environment (data/catalog.json meta.upstreamCommit)",
+      "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "mathlib_cache": "lake exe cache get (8690 files, lakecache.blob.core.windows.net)"
+    }
+  },
+  "toolchains": {
+    "lean": "leanprover/lean4:v4.33.1 (commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+    "rust": "1.97.0 (2d8144b78 2026-07-07), cargo 1.97.0",
+    "python": "3.13.18",
+    "platform": "x86_64 Linux container, 2 CPU cores, no GPU"
+  },
+  "evidence_files": {
+    "replacement/README.md": "65a5642ef2cc3690a45dc5812b3e51039148c647e265ffa0a2f2925dd0213948",
+    "replacement/core-check.txt": "af941ee69dd7233461eab6de70b06fc5648471f014dc4ce4b1eb6f65ae9a5d5c",
+    "replacement/core-harness.lean": "92fa53aa509133a61428a0b68635ecc6e726f9c0d0a466380dfe427b25c8afc4",
+    "replacement/oeis-a026225.lean": "9e2304356700c2aefd6c01097ce73ec82b0051d32d93da63d14aabf134bf2561",
+    "paper/kimberling-records.pdf": "3b3a14c08171b1283bb4574b989efa15b954a2870d52ed5c4fafe780ddf91244",
+    "video/README.md": "cc8c64f0936e393a662d8396fa42328e86dc00f3e0eb83eafd42e2b4e6d5e8b3",
+    "video/kimberling-records.mp4": "a42ce9a21d3627fa0191d838bf3073b7d6f1f13f82ff8a4ff16bc6191ede9663",
+    "video/transcript.md": "cada422f4221fb4b3a43f40d7017c763f3e57da88dc535b3e0fd18856eb761e8"
+  },
+  "core_check_txt": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "external_receipts_not_reproduced": {
+    "lefttosolve receipt #1102": "https://lefttosolve.com/r/1102 (shadow mode; not fetched here)",
+    "upstream PR #76813": "Genbox's accepted proof, cited; PR page not fetched (GitHub API not available to this session)",
+    "issue #185771": "cited; not fetched"
+  }
+}

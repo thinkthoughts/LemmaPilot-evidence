@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G08_not_dvd3_5: 3 does not divide 5 (the i ≥ 1 case of 5 ∉ A026225, given 3 ∣ 3^(i+1)(3t+1))
+(rlt-goal
+  (id LEMMA001.G08_not_dvd3_5)
+  (convention NAT-LOGIC)
+  (goal "¬(∃k. 5 = 3 × k)")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

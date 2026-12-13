@@ -1,0 +1,454 @@
+{
+  "preregistration_sha256": "33b9e716b4846cc930f25e4789406c1e543b76e5d53ad186ecd8df294c7e87fd",
+  "summary": {
+    "total": 26,
+    "matched": 25,
+    "mismatched": [
+      "H02"
+    ],
+    "not_run": []
+  },
+  "results": [
+    {
+      "id": "H00",
+      "class": "control",
+      "desc": "unchanged harness",
+      "expected": {
+        "lean_core": "ACCEPT",
+        "correspondence": "ACCEPT"
+      },
+      "observed": {
+        "lean_core": "ACCEPT",
+        "correspondence": "ACCEPT"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "correspondence": "ld suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmpjttfksiq/Corr.lean:126:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H01",
+      "class": "altered conclusion",
+      "desc": "¬ InA026225 m → InA026225 m in the theorem",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmpf0lecl82/Harness.lean:202:12: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce\n\ncase neg\nm : ℕ\nhm : 1 ≤ m\nhr : IsRecord m\nh1 : ¬m = 1\n⊢ InA026225 m\n/tmp/tmpf0lecl82/Harness.lean:228:35: error: Application type mismatch: The argument\n  hf\nhas type\n  InA026225 m\nbut is expected to have type\n  ¬InA026225 m\nin the application\n  late_value m hm hf\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "gument\n  hf\nhas type\n  InA026225 m\nbut is expected to have type\n  ¬InA026225 m\nin the application\n  late_value m hm hf\n/tmp/tmpf0lecl82/Corr.lean:267:2: error: Type mismatch\n  RLTH.solution m hm\nhas type\n  IsRecord m ↔ m = 1 ∨ InA026225 m\nbut is expected to have type\n  IsRecord m ↔ m = 1 ∨ ¬InA026225 m\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H02",
+      "class": "changed quantifier domain",
+      "desc": "1 ≤ m → 2 ≤ m (weaker theorem)",
+      "expected": {
+        "lean_core": "ACCEPT",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": false,
+      "log_tail": {
+        "lean_core": "/tmp/tmpmhg0sbj0/Harness.lean:226:8: error: Type mismatch\n  hm\nhas type\n  2 ≤ m\nbut is expected to have type\n  1 ≤ m\n/tmp/tmpmhg0sbj0/Harness.lean:228:32: error: Application type mismatch: The argument\n  hm\nhas type\n  2 ≤ m\nbut is expected to have type\n  1 ≤ m\nin the application\n  late_value m hm\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "m\nhas type\n  2 ≤ m\nbut is expected to have type\n  1 ≤ m\nin the application\n  late_value m hm\n/tmp/tmpmhg0sbj0/Corr.lean:267:24: error: Application type mismatch: The argument\n  hm\nhas type\n  1 ≤ m\nbut is expected to have type\n  2 ≤ m\nin the application\n  RLTH.solution m hm\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H03",
+      "class": "indexing",
+      "desc": "a k := stage (2*k) k → stage (2*k - 1) k",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmpkz77e27s/Harness.lean:45:6: error: Failed to rewrite using equation theorems for `stage`\n\nHint: Try rewriting with `OMA.S_oeis_a026225.stage.eq_def`\n/tmp/tmpkz77e27s/Harness.lean:76:2: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  d ≥ 0\n  c ≥ 0\n  b ≥ 1\n  2*b - c ≥ 0\n  2*b - d ≤ -1\nwhere\n b := ↑k\n c := ↑(stage (2 * k) k)\n d := ↑(stage (2 * k - 1) k)\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmpkz77e27s/Corr.lean:254:50: error: unsolved goals\nk : ℕ\n⊢ OMA.S_oeis_a026225.stage (2 * k - 1) k = OMA.S_oeis_a026225.stage (2 * k) k\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H04",
+      "class": "boundary",
+      "desc": "initial value a(1) = 1 → 2",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmpe9hd01t4/Harness.lean:32:9: error: unsolved goals\ncase zero.isTrue\nk : ℕ\nh✝ : k = 1\n⊢ False\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "c2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmpe9hd01t4/Corr.lean:250:2: error: Type mismatch\n  rfl\nhas type\n  ?m.7 = ?m.7\nbut is expected to have type\n  stage 0 = OMA.S_oeis_a026225.stage 0\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [sorryAx]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H05",
+      "class": "sequence construction",
+      "desc": "parity test n % 2 = 1 → n % 2 = 0",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "mpArgs false`\n/tmp/tmplkwvqe2s/Harness.lean:135:30: warning: This simp argument is unused:\n  ↓reduceIte\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [hodd, true_or, hdiv]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n/tmp/tmplkwvqe2s/Harness.lean:137:10: warning: This simp argument is unused:\n  Function.update_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hr]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": " unsolved goals\nf : ℕ → ℕ\nn : ℕ\n⊢ (if n % 2 = 0 ∨ f (n - n / 2) ≠ 0 then Function.update f (n + n / 2) n else Function.update f (n - n / 2) n) =\n    if n % 2 = 1 ∨ f (n - n / 2) ≠ 0 then Function.update f (n + n / 2) n else Function.update f (n - n / 2) n\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, sorryAx, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H06",
+      "class": "sequence construction",
+      "desc": "occupancy test ≠ 0 → = 0",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "counterexample may satisfy the constraints\n  c ≥ 1\n  b ≥ 1\n  2*b - c ≤ -1\nwhere\n b := ↑(2 * k - 1 + 1 - k)\n c := ↑(stage (2 * k - 1) k)\n/tmp/tmpww8emocm/Harness.lean:123:82: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 1\nwhere\n b := ↑(2 * m - 1 + 1 - m)\n/tmp/tmpww8emocm/Harness.lean:123:82: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  c ≥ 1\n  b ≥ 1\nwhere\n b := ↑(2 * m - 1 + 1 - m)\n c := ↑(stage (2 * m - 1) m)\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": " unsolved goals\nf : ℕ → ℕ\nn : ℕ\n⊢ (if n % 2 = 1 ∨ f (n - n / 2) = 0 then Function.update f (n + n / 2) n else Function.update f (n - n / 2) n) =\n    if n % 2 = 1 ∨ f (n - n / 2) ≠ 0 then Function.update f (n + n / 2) n else Function.update f (n - n / 2) n\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, sorryAx, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H07",
+      "class": "incorrect Function.update",
+      "desc": "update erases every other position",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _f\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n/tmp/tmp75c8oiu6/Harness.lean:3:0: error: Not a definitional equality: the left-hand side\n  update f k v i\nis not definitionally equal to the right-hand side\n  if i = k then v else f i\n/tmp/tmp75c8oiu6/Harness.lean:4:56: error: Type mismatch\n  rfl\nhas type\n  ?m.7 = ?m.7\nbut is expected to have type\n  update f k v i = if i = k then v else f i\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": " `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmp75c8oiu6/Corr.lean:241:72: error: unsolved goals\nf : ℕ → ℕ\nk v i : ℕ\n⊢ (if i = k then v else 0) = if i = k then v else f i\n'RLTLemma001.update_eq' depends on axioms: [propext, sorryAx, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, sorryAx, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H08",
+      "class": "incorrect Function.update",
+      "desc": "write-once update (ignores writes to filled positions); agrees with the real update on every reachable state (no double writes, reference W1), differs as a function",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmpg37w1fki/Harness.lean:3:0: error: Not a definitional equality: the left-hand side\n  update f k v i\nis not definitionally equal to the right-hand side\n  if i = k then v else f i\n/tmp/tmpg37w1fki/Harness.lean:4:56: error: Type mismatch\n  rfl\nhas type\n  ?m.7 = ?m.7\nbut is expected to have type\n  update f k v i = if i = k then v else f i\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmpg37w1fki/Corr.lean:241:72: error: unsolved goals\nf : ℕ → ℕ\nk v i : ℕ\n⊢ (if i = k ∧ f i = 0 then v else f i) = if i = k then v else f i\n'RLTLemma001.update_eq' depends on axioms: [propext, sorryAx, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, sorryAx, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H09",
+      "class": "altered record predicate",
+      "desc": "a j < a k → a j ≤ a k (equivalent here because a is injective)",
+      "expected": {
+        "lean_core": "ACCEPT",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "ACCEPT",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "correspondence": "nnecessarySeqFocus false`\n/tmp/tmp49wgdtpb/Corr.lean:258:84: error: unsolved goals\nk : ℕ\n⊢ (1 ≤ k ∧ ∀ (j : ℕ), 1 ≤ j → j < k → OMA.S_oeis_a026225.a j ≤ OMA.S_oeis_a026225.a k) ↔\n    1 ≤ k ∧ ∀ (j : ℕ), 1 ≤ j → j < k → OMA.S_oeis_a026225.a j < OMA.S_oeis_a026225.a k\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H10",
+      "class": "altered sequence membership",
+      "desc": "3k + 1 → 3k + 2",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "  b ≥ 0\nwhere\n b := ↑t\n/tmp/tmpm6ds7u96/Harness.lean:159:43: error: Application type mismatch: The argument\n  Nat.mul_comm ?m.108 ?m.109\nhas type\n  ?m.108 * ?m.109 = ?m.109 * ?m.108\nbut is expected to have type\n  3 ^ i * (3 * t + 2) * 3 = 3 * (3 ^ i * (3 * t + 1))\nin the application\n  Eq.trans ht (Nat.mul_comm ?m.108 ?m.109)\n/tmp/tmpm6ds7u96/Harness.lean:177:45: error: unsolved goals\nk : ℕ\nih : ∀ (m : ℕ), m < k → 1 ≤ m → (stage (2 * m - 1) m ≠ 0 ↔ InA026225 m)\nhk : 1 ≤ k\nm : ℕ := k / 3\nh : k = 3 * m + 1\n⊢ False\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "eft-hand side\n  InA026225\nis not definitionally equal to the right-hand side\n  OMA.S_oeis_a026225.InA026225\n/tmp/tmpm6ds7u96/Corr.lean:261:68: error: Type mismatch\n  rfl\nhas type\n  ?m.3 = ?m.3\nbut is expected to have type\n  InA026225 = OMA.S_oeis_a026225.InA026225\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H11",
+      "class": "unauthorized axiom",
+      "desc": "form_three discharged by a new axiom",
+      "expected": {
+        "lean_core": "REJECT_AXIOMS",
+        "correspondence": "REJECT_AXIOMS"
+      },
+      "observed": {
+        "lean_core": "REJECT_AXIOMS",
+        "correspondence": "REJECT_AXIOMS"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "'OMA.solution' depends on axioms: [propext, rlt_extra, Classical.choice, Quot.sound]\n",
+        "correspondence": "\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmp3vv30pg4/Corr.lean:126:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, rlt_extra, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "H12",
+      "class": "admitted proof",
+      "desc": "form_three by sorry",
+      "expected": {
+        "lean_core": "REJECT_AXIOMS",
+        "correspondence": "REJECT_AXIOMS"
+      },
+      "observed": {
+        "lean_core": "REJECT_AXIOMS",
+        "correspondence": "REJECT_AXIOMS"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmprgzv6nde/Harness.lean:139:16: warning: declaration uses `sorry`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "arySeqFocus false`\n/tmp/tmprgzv6nde/Corr.lean:126:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmprgzv6nde/Corr.lean:142:16: warning: declaration uses `sorry`\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "V01",
+      "class": "valid alternative (false-rejection control)",
+      "desc": "rename stage_bound → sb everywhere",
+      "expected": {
+        "lean_core": "ACCEPT",
+        "correspondence": "ACCEPT"
+      },
+      "observed": {
+        "lean_core": "ACCEPT",
+        "correspondence": "ACCEPT"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "correspondence": "ld suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmp2tlo4t17/Corr.lean:126:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "V02",
+      "class": "valid alternative (false-rejection control)",
+      "desc": "InA026225 written as (3k+1)·3^i (commuted product)",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmp6riv4gej/Harness.lean:158:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  ?n * ?m * ?k\nin the target expression\n  k = (3 * t + 1) * (3 ^ i * 3)\n\ncase succ\nk : ℕ\nhk : k % 3 = 2\nt i : ℕ\nht : k = (3 * t + 1) * (3 ^ i * 3)\n⊢ False\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "eft-hand side\n  InA026225\nis not definitionally equal to the right-hand side\n  OMA.S_oeis_a026225.InA026225\n/tmp/tmp6riv4gej/Corr.lean:261:68: error: Type mismatch\n  rfl\nhas type\n  ?m.3 = ?m.3\nbut is expected to have type\n  InA026225 = OMA.S_oeis_a026225.InA026225\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "V03",
+      "class": "valid alternative (false-rejection control)",
+      "desc": "IsRecord binders reordered: j < k before 1 ≤ j",
+      "expected": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "observed": {
+        "lean_core": "REJECT_COMPILE",
+        "correspondence": "REJECT_COMPILE"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "/tmp/tmpque5egn2/Harness.lean:219:26: error: Application type mismatch: The argument\n  hj1\nhas type\n  1 ≤ j\nbut is expected to have type\n  j < m\nin the application\n  hr.right j hj1\n/tmp/tmpque5egn2/Harness.lean:229:29: error: Application type mismatch: The argument\n  hj\nhas type\n  j < m\nbut is expected to have type\n  1 ≤ j\nin the application\n  a_bound j hj\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "correspondence": "j\nin the application\n  a_bound j hj\n/tmp/tmpque5egn2/Corr.lean:258:84: error: unsolved goals\nk : ℕ\n⊢ (1 ≤ k ∧ ∀ j < k, 1 ≤ j → OMA.S_oeis_a026225.a j < OMA.S_oeis_a026225.a k) ↔\n    1 ≤ k ∧ ∀ (j : ℕ), 1 ≤ j → j < k → OMA.S_oeis_a026225.a j < OMA.S_oeis_a026225.a k\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, sorryAx, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "V04",
+      "class": "valid alternative (false-rejection control)",
+      "desc": "comment and blank lines inserted before form_three",
+      "expected": {
+        "lean_core": "ACCEPT",
+        "correspondence": "ACCEPT"
+      },
+      "observed": {
+        "lean_core": "ACCEPT",
+        "correspondence": "ACCEPT"
+      },
+      "match": true,
+      "log_tail": {
+        "lean_core": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "correspondence": "ld suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/tmp/tmpegqu1b6x/Corr.lean:126:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]\n'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]\n"
+      }
+    },
+    {
+      "id": "U00",
+      "class": "control",
+      "desc": "replacement unchanged",
+      "expected": {
+        "upstream_checker": "ACCEPT"
+      },
+      "observed": {
+        "upstream_checker": "ACCEPT"
+      },
+      "match": true,
+      "log_tail": {
+        "upstream_checker": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      }
+    },
+    {
+      "id": "U01",
+      "class": "changed quantifier domain",
+      "desc": "explicit weaker type 2 ≤ m in place of type_of% @main",
+      "expected": {
+        "upstream_checker": "REJECT_GUARD"
+      },
+      "observed": {
+        "upstream_checker": "REJECT_GUARD"
+      },
+      "match": true,
+      "log_tail": {
+        "upstream_checker": "lint: must contain exactly one `theorem OMA.solution : type_of% @OMA.S_oeis_a026225.main := ...` or `theorem OMA.disproof : ¬ (type_of% @OMA.S_oeis_a026225.main) := ...`, and no other mention of them"
+      }
+    },
+    {
+      "id": "U02",
+      "class": "unauthorized axiom",
+      "desc": "form_three discharged by a new axiom",
+      "expected": {
+        "upstream_checker": "REJECT_GUARD"
+      },
+      "observed": {
+        "upstream_checker": "REJECT_GUARD"
+      },
+      "match": true,
+      "log_tail": {
+        "upstream_checker": "lint: forbidden: 'axiom'"
+      }
+    },
+    {
+      "id": "U03",
+      "class": "admitted proof",
+      "desc": "form_three by sorry",
+      "expected": {
+        "upstream_checker": "REJECT_GUARD"
+      },
+      "observed": {
+        "upstream_checker": "REJECT_GUARD"
+      },
+      "match": true,
+      "log_tail": {
+        "upstream_checker": "lint: forbidden: 'sorry'"
+      }
+    },
+    {
+      "id": "P00",
+      "class": "control",
+      "desc": "evidence files unchanged",
+      "expected": {
+        "provenance": "ACCEPT"
+      },
+      "observed": {
+        "provenance": "ACCEPT"
+      },
+      "match": true,
+      "log_tail": {
+        "provenance": "{\n  \"checks\": {\n    \"E1_proof_digest\": true,\n    \"E2_readme_states_digest\": true,\n    \"E3_harness_digest\": true,\n    \"E4_axiom_record\": true\n  },\n  \"verdict\": \"ACCEPT\"\n}\n"
+      }
+    },
+    {
+      "id": "P01",
+      "class": "evidence-manifest corruption",
+      "desc": "one byte of the archived proof changed (a comment character)",
+      "expected": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "observed": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "match": true,
+      "log_tail": {
+        "provenance": "{\n  \"checks\": {\n    \"E1_proof_digest\": false,\n    \"E2_readme_states_digest\": true,\n    \"E3_harness_digest\": true,\n    \"E4_axiom_record\": true\n  },\n  \"verdict\": \"REJECT_PROVENANCE\"\n}\n"
+      }
+    },
+    {
+      "id": "P02",
+      "class": "evidence-manifest corruption",
+      "desc": "README's stated SHA-256 altered",
+      "expected": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "observed": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "match": true,
+      "log_tail": {
+        "provenance": "{\n  \"checks\": {\n    \"E1_proof_digest\": true,\n    \"E2_readme_states_digest\": false,\n    \"E3_harness_digest\": true,\n    \"E4_axiom_record\": true\n  },\n  \"verdict\": \"REJECT_PROVENANCE\"\n}\n"
+      }
+    },
+    {
+      "id": "P03",
+      "class": "evidence-manifest corruption",
+      "desc": "core-check.txt axiom line gains an extra axiom",
+      "expected": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "observed": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "match": true,
+      "log_tail": {
+        "provenance": "{\n  \"checks\": {\n    \"E1_proof_digest\": true,\n    \"E2_readme_states_digest\": true,\n    \"E3_harness_digest\": true,\n    \"E4_axiom_record\": false\n  },\n  \"verdict\": \"REJECT_PROVENANCE\"\n}\n"
+      }
+    },
+    {
+      "id": "P04",
+      "class": "evidence-manifest corruption",
+      "desc": "a package file changed after MANIFEST.sha256 was written",
+      "expected": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "observed": {
+        "provenance": "REJECT_PROVENANCE"
+      },
+      "match": true,
+      "log_tail": {
+        "provenance": "{\n  \"checks\": {\n    \"E1_proof_digest\": true,\n    \"E2_readme_states_digest\": true,\n    \"E3_harness_digest\": true,\n    \"E4_axiom_record\": true,\n    \"E5_package_manifest\": false\n  },\n  \"verdict\": \"REJECT_PROVENANCE\"\n}\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G06_member_9: 9 = 3^2 (3·0 + 1): 9 is in A026225 (i = 2, 3^2 written 3 × 3)
+(rlt-goal
+  (id LEMMA001.G06_member_9)
+  (convention NAT-LOGIC)
+  (goal "∃k. 9 = (3 × 3) × (3 × k + 1)")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

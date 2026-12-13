@@ -1,0 +1,22 @@
+{
+  "M": 1000000,
+  "checks": {
+    "W1_no_double_write": true,
+    "W2_all_filled": true,
+    "W3_positive_values": true,
+    "W4_writer_at_most_2k": true,
+    "W5_value_is_permutation_prefix": true,
+    "O1_first_terms_A026177": true,
+    "O2_first_terms_A026179": true,
+    "T1_membership_tests_agree": true,
+    "MAIN_statement_holds_up_to_M": true,
+    "I1_early_write_characterisation": true,
+    "F1_dekking_closed_form": true,
+    "O3_oeis_data_first_20": true,
+    "O4_oeis_data_A026225": true,
+    "O5_oeis_data_A026179": true
+  },
+  "first_failures": [],
+  "record_count": 499999,
+  "ok": true
+}

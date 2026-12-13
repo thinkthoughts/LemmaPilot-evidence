@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G01_fill_n7: n = 7 is odd, h = floor(7/2) = 3, R = 10: the filling rule writes a(10) = 7
+(rlt-goal
+  (id LEMMA001.G01_fill_n7)
+  (convention NAT-LOGIC)
+  (goal "∃h. 7 = 2 × h + 1 ∧ 7 + h = 10")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

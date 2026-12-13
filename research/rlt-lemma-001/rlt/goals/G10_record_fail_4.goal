@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G10_record_fail_4: m = 4: 3·a(4) = 9 = 2·4 + 1 and a(4) = 3 < 4 = 2·2 = a(2), so 4 is not a record
+(rlt-goal
+  (id LEMMA001.G10_record_fail_4)
+  (convention NAT-LOGIC)
+  (goal "3 × 3 = 2 × 4 + 1 ∧ ∃z. (z + 1) + 3 = 2 × 2")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

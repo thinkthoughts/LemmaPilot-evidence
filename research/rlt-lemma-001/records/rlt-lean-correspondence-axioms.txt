@@ -1,0 +1,3 @@
+'RLTLemma001F.not_member_5_from_components' depends on axioms: [propext]
+'RLTLemma001F.G10_not_record_4' depends on axioms: [propext, Quot.sound]
+'RLTLemma001F.G02_values' does not depend on any axioms

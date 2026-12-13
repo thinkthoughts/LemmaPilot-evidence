@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G09_bound_13: early-write bound instance: a(13) = 9 satisfies 3·a(k) = 2k + 1
+(rlt-goal
+  (id LEMMA001.G09_bound_13)
+  (convention NAT-LOGIC)
+  (goal "3 × 9 = 2 × 13 + 1")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

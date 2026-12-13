@@ -1,0 +1,18 @@
+id	expected	observed	match	detail
+G01_fill_n7	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G02_fill_n8	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G03_fill_n4	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G04_member_4	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G05_member_12	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G06_member_9	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G09_bound_13	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G10_record_fail_4	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero
+G07_not_form_5	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero, q1_succ_inj, q2_zero_ne_succ, q3_zero_or_succ
+G08_not_dvd3_5	ACCEPT	ACCEPT	yes	regenerated certificate byte-identical; axioms used add_succ, add_zero, mul_succ, mul_zero, q1_succ_inj, q2_zero_ne_succ, q3_zero_or_succ
+G11_odd_write_universal	NOT_FOUND	NOT_FOUND	yes	bounds depth ≤ 3, saturation rounds ≤ 32, e-graph nodes ≤ 4000, numeral witnesses ≤ 12, search calls ≤ 20000
+N01_false_member_5	NOT_FOUND	NOT_FOUND	yes	bounds depth ≤ 3, saturation rounds ≤ 32, e-graph nodes ≤ 4000, numeral witnesses ≤ 12, search calls ≤ 20000
+N02_false_fill_n7	NOT_FOUND	NOT_FOUND	yes	bounds depth ≤ 3, saturation rounds ≤ 32, e-graph nodes ≤ 4000, numeral witnesses ≤ 12, search calls ≤ 20000
+T01_goal_altered	REFUSED	REFUSED	yes	verdict REJECT — last step proves `∃h. (7 = (2 × h) + 1 ∧ 7 + h = 10)`, the goal is `∃h. (7 = (2 × h) + 1 ∧ 7 + h = 11)`
+T02_axioms_peano_add	REFUSED	REFUSED	yes	verdict REJECT at step s1 — axiom `mul_succ` is unregistered
+T03_step_deleted	REFUSED	REFUSED	yes	verdict REJECT at step Wd — premise `Wq1` is not an earlier step
+T04_conclusion_altered	REFUSED	REFUSED	yes	verdict REJECT at step G — imp-intro: assumption `h` does not match: it states `∃k. 5 = 3 × k`, the rule discharges `∃k. 6 = 3 × k`

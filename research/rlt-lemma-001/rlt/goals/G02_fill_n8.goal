@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G02_fill_n8: n = 8 even, h = 4, L = 4, R = 12 (a(4) is already 3, so a(12) = 8)
+(rlt-goal
+  (id LEMMA001.G02_fill_n8)
+  (convention NAT-LOGIC)
+  (goal "∃h. 8 = 2 × h ∧ h + 4 = 8 ∧ 8 + h = 12")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

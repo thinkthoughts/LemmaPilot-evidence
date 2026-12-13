@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F N02_false_fill_n7: negative control: wrong write position for n = 7
+(rlt-goal
+  (id LEMMA001.N02_false_fill_n7)
+  (convention NAT-LOGIC)
+  (goal "∃h. 7 = 2 × h + 1 ∧ 7 + h = 11")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

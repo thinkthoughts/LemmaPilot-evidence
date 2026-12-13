@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G04_member_4: 4 = 3^0 (3·1 + 1): 4 is in A026225 (i = 0)
+(rlt-goal
+  (id LEMMA001.G04_member_4)
+  (convention NAT-LOGIC)
+  (goal "∃k. 4 = 3 × k + 1")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

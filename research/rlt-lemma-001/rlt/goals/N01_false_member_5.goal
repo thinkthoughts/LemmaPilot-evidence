@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F N01_false_member_5: negative control: false membership claim
+(rlt-goal
+  (id LEMMA001.N01_false_member_5)
+  (convention NAT-LOGIC)
+  (goal "∃k. 5 = 3 × k + 1")
+  (mode unconditional)
+  (axioms ROBINSON-Q))

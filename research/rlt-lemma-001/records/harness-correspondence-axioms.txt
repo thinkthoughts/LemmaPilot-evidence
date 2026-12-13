@@ -1,0 +1,4 @@
+'RLTLemma001.update_eq' depends on axioms: [propext, Quot.sound]
+'RLTLemma001.stage_eq' depends on axioms: [propext, Quot.sound]
+'RLTLemma001.harness_proves_upstream_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTLemma001.harness_statement_iff_upstream' depends on axioms: [propext, Quot.sound]

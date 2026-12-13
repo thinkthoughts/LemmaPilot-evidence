@@ -1,0 +1,7 @@
+; RLT-LEMMA-001F G07_not_form_5: 5 is not 3k + 1 (the i = 0 case of 5 ∉ A026225)
+(rlt-goal
+  (id LEMMA001.G07_not_form_5)
+  (convention NAT-LOGIC)
+  (goal "¬(∃k. 5 = 3 × k + 1)")
+  (mode unconditional)
+  (axioms ROBINSON-Q))
