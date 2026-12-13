@@ -18,7 +18,7 @@
 | 001D 20.4% reduction | **PASS** (reproduced) | `prooflen`: 4,968 vs 6,242; also −7% elaborated term size, lower kernel time |
 | 001E Adversarial suite | **PASS**, 25/26 as pre-registered; H02 differs and is kept | pre-registration committed first (`4794ad03`) |
 | 001F RLT kernel | **PASS** for components | 10 component certificates accepted by the unchanged kernel; 7 negative controls as expected; `main` itself is outside RLT's language |
-| 001G Package and clean replay | see `REPLAY.md` §Results | — |
+| 001G Package and clean replay | **PASS**: 14 of 14 replay steps | fresh clone of `bfd18784` and of every dependency (REPLAY.md §Results; same machine) |
 
 ## 2. Principal findings
 

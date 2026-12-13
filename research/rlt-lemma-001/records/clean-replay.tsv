@@ -1,0 +1,15 @@
+step	outcome	detail
+R01_evidence_provenance	PASS	E1–E4: archived proof, README digest, harness, axiom record
+R02_package_manifest	PASS	70 files match MANIFEST.sha256
+R03_core_harness_lean_4_33_1	PASS	output equals core-check.txt; 1.88 s
+R04_reference_model_1e6	PASS	14 checks hold for m <= 1000000
+R05_lean_eval_vs_reference	PASS	Lean a(1..20) equals reference model and OEIS DATA
+R06_rlt_lean_correspondence	PASS	3 axiom reports, none outside propext/Quot.sound
+R07_rlt_kernel_replay	PASS	17 RLT outcomes match rlt/expected.tsv; certificates regenerate byte-identically
+R08_upstream_check_original	PASS	{"rc": 0, "peak_rss_mb": 5058.1} verdict: accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound wall_seconds: 80.73 
+R09_upstream_check_replacement	PASS	{"rc": 0, "peak_rss_mb": 5018.0} verdict: accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound wall_seconds: 29.57 
+R10_upstream_check_current_main	PASS	{"rc": 0, "peak_rss_mb": 4982.7} verdict: accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound wall_seconds: 26.3 
+R11_harness_to_upstream_correspondence	PASS	local Function.update = Mathlib Function.update; harness theorem transports to upstream main
+R12_adversarial_suite	PASS	26 of 26 observed outcomes reproduce the committed results; vs pre-registration: {"total": 26, "matched": 25, "mismatched": ["H02"], "not_run": []}
+R13_compression_measurements	PASS	prooflen 6242/4968/2439 and proof-term sizes reproduced; timings in /home/claude/clean/work/measurements.json
+R14_upstream_status	PASS	main edc6b7f515b4f7778078a25d5c41cbcec5f94b18: proof is still PR #222642's (2,439 prooflen); LemmaPilot fork branch at c628c7a3b8a78f822a005716a8086ba3deeaaed8

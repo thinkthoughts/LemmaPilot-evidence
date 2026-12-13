@@ -54,4 +54,10 @@ python3 -I $P/compression/measure.py FC $P/sources/proofs $P/sources/prooflen-c7
 
 ## Results
 
-The clean replay of the committed package is recorded in `records/clean-replay.tsv` (fresh clone of the pushed branch, fresh clones of every dependency, new working directory). Summary in `ASSESSMENT.md` §1, row 001G.
+Clean replay, 2026-12-13, of commit `bfd18784` (fresh `git clone -b rlt-lemma-001` of the pushed branch into a new directory; fresh clones of open-math-agents, formal-conjectures, Mathlib and its dependencies, and thinkthoughts/rlt; `--measure`): **14 PASS, 0 FAIL, 0 BLOCKED, 0 NOT_RUN** (`records/clean-replay.tsv`).
+
+- R12 reproduced all 26 committed adversarial outcomes, including H02's departure from the pre-registration.
+- R13 reproduced the upstream metric, counts and proof-term sizes exactly; timings differ run to run, with the same ordering: kernel 0.88 / 0.70 / 0.69 s and profiled elaboration 5.6 / 3.7 / 3.4 s for original / replacement / current main (`records/clean-replay-measurements.json`).
+- R14: upstream main had advanced to `edc6b7f5`; its A026225 proof is still PR #222642's, and the LemmaPilot fork branch is still at `c628c7a3`.
+
+Independence limits of this replay: it ran on the same container as the original runs, by the same operator, and `lake exe cache get` served the Mathlib build files from the local content-addressed cache (`No files to download`; files are verified by hash). A replay on another machine by another person is the stronger test, and is what `RECIPROCAL.md` asks for.
